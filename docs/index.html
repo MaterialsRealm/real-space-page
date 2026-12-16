@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Open-source real-space electronic structure software, publications and learning resources for computational materials science.">
+  <title>Real Space — Electronic structure in real space</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/site.js"></script>
+  <script defer src="./assets/figures.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap header-row">
+      <a class="brand" href="./"><img src="./assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav id="nav" aria-label="Main">
+        <a aria-current="page" href="./">Home</a>
+        <a href="./software/">Software</a>
+        <a href="./publications/">Publications</a>
+        <a href="./about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="open-search" aria-label="Search site" aria-keyshortcuts="/" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Computational materials science</p>
+          <h1>Electronic structure<br>in <em>real space.</em></h1>
+          <p class="lead">Open-source software for calculating the electronic and optical properties of molecules, nanostructures and solids.</p>
+          <div class="actions">
+            <a href="./software/" class="button">Explore software<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a>
+            <a href="./publications/" class="button outline"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#book"/></svg>Publications</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <canvas id="orbital" width="1260" height="920" aria-label="Illustration of a benzene molecular orbital. Rotate with the left and right arrow keys." role="img" tabindex="0"></canvas>
+          <noscript><img src="images/hamiltonian.png" width="510" height="382" alt="Illustration of the Hamiltonian acting on a wave function"></noscript>
+          <figcaption hidden>
+            <div aria-live="polite" aria-atomic="true"><span id="fig-num">FIG. 01</span><span id="fig-name">Benzene π orbital</span></div>
+            <div class="figure-controls">
+              <button type="button" data-step="-1" aria-label="Previous illustration"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#left"/></svg></button>
+              <button type="button" data-step="1" aria-label="Next illustration"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#right"/></svg></button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap home-software">
+      <div class="section-head"><h2>Software</h2><a href="./software/" class="link">All software<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a></div>
+      <div class="projects">
+        <a class="project parsec" href="./software/#parsec">
+      <div><h3>PARSEC</h3><p>Ground-state calculations using real-space density functional theory.</p><span class="link">View software <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></span></div>
+      <canvas width="540" height="400" class="plot parsec" data-plot="parsec" aria-hidden="true"></canvas>
+    </a>
+        <a class="project nanogw" href="./software/#nanogw">
+      <div><h3>NanoGW</h3><p>Excited-state calculations and optical spectra for nanoscale systems.</p><span class="link">View software <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></span></div>
+      <canvas width="540" height="400" class="plot nanogw" data-plot="nanogw" aria-hidden="true"></canvas>
+    </a>
+      </div>
+    </section>
+    <section class="wrap home-papers">
+      <div class="section-head"><h2>Publications</h2><a href="./publications/" class="link">All publications<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a></div>
+      <a class="small-paper" href="./publications/#paper-1"><time>2023</time><div><h3>Roadmap on electronic structure codes in the exascale era</h3><p>Modelling and Simulation in Materials Science and Engineering, 31, 063301</p></div><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a><a class="small-paper" href="./publications/#paper-2"><time>2023</time><div><h3>Real-space solution to the electronic structure problem for nearly a million electrons</h3><p>The Journal of Chemical Physics, 158, 244114</p></div><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a><a class="small-paper" href="./publications/#paper-3"><time>2023</time><div><h3>Solving the electronic structure problem for over 100,000 atoms in real space</h3><p>Physical Review Materials, 7, L063001</p></div><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow"/></svg></a>
+    </section>
+  </main>
+  <footer class="bottom">
+    <div class="wrap footer-row">
+      <a class="brand" href="./"><img src="./assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav aria-label="Footer">
+        <a href="./software/">Software</a>
+          <a href="./publications/">Publications</a>
+          <a href="./about/">About</a>
+      </nav>
+      <a href="#top" class="link">Back to top<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="find" aria-label="Search Real Space">
+    <div class="query-bar">
+      <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search"/></svg>
+      <input type="search" placeholder="Search software and publications" aria-label="Search site" autocomplete="off" spellcheck="false" autofocus>
+      <button class="close-search" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button>
+    </div>
+    <div id="matches" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>

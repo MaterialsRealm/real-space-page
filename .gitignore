@@ -1651,3 +1651,7 @@ http-client.private.env.json
 !.zed/settings.json
 !.zed/tasks.json
 !.zed/debug.json
+
+# The complete static site is published from this directory.
+!/docs/
+!/docs/downloads/

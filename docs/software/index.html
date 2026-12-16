@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Get the PARSEC and NanoGW source code, user guides, calculation inputs and citation information.">
+  <title>Software · Real Space</title>
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap header-row">
+      <a class="brand" href="../"><img src="../assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav id="nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a aria-current="page" href="../software/">Software</a>
+        <a href="../publications/">Publications</a>
+        <a href="../about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="open-search" aria-label="Search site" aria-keyshortcuts="/" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-intro"><div class="wrap">
+      <p class="eyebrow">Research tools</p>
+      <h1>Software</h1>
+      <p class="lead">Start with a ground-state electronic structure calculation in PARSEC, then use its output in NanoGW to study electronic and optical excitations.</p>
+    </div></div>
+    <div class="wrap split-content">
+      <nav class="contents" aria-label="Software sections">
+        <a href="#parsec">PARSEC</a>
+        <a href="#nanogw">NanoGW</a>
+      </nav>
+      <div class="reading">
+        <section id="parsec">
+          <div class="feature-title"><h2>PARSEC</h2><span>Ground state</span></div>
+          <p class="intro-copy">The Pseudopotential Algorithm for Real-Space Electronic Calculations solves the electronic structure problem on a real-space grid.</p>
+          <div class="actions"><a href="https://github.com/PARSEC-real-space-code/PARSEC" class="button">Source on GitHub<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#out"/></svg></a><a href="https://github.com/PARSEC-real-space-code/PARSEC/blob/main/doc/guide.pdf" class="button outline"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#book"/></svg>User guide</a></div>
+          <h3>Calculation inputs</h3>
+          <p>PARSEC uses finite differences and pseudopotentials to solve the Kohn–Sham equations. Choose grid parameters and atomic coordinates for the system, then provide a pseudopotential file for each atomic species.</p>
+          <h3>License and use</h3>
+          <p>PARSEC is available under the <a href="https://github.com/PARSEC-real-space-code/PARSEC/blob/main/LICENSE" class="link">GNU General Public License<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#out"/></svg></a>. The bundled L-BFGS package has its own conditions of use. The code is distributed without warranty.</p>
+          <h3>How to cite PARSEC</h3>
+          <p>Use the references that describe the methods in your calculation.</p>
+          <ul class="ref-list"><li><a href="../publications/#paper-102">Finite-difference-pseudopotential method: Electronic structure calculations without a basis (1994)</a></li><li><a href="../publications/#paper-99">The pseudopotential-density functional method applied to nanostructures (2000)</a></li><li><a href="../publications/#paper-84">PARSEC-the pseudopotential algorithm for real-space electronic structure calculations: Recent Advances and novel applications to nano-structures (2006)</a></li><li><a href="../publications/#paper-47">Numerical Methods for Electronic Structure Calculations of Materials (2010)</a></li></ul>
+        </section>
+        <section id="nanogw">
+          <div class="feature-title"><h2>NanoGW</h2><span>Excited states</span></div>
+          <p class="intro-copy">NanoGW computes excitation energies and optical properties, with an emphasis on molecules and nanoclusters.</p>
+          <div class="actions"><a href="https://github.com/PARSEC-real-space-code/NanoGW" class="button">Source on GitHub<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#out"/></svg></a><a href="https://github.com/PARSEC-real-space-code/NanoGW/blob/main/manual.pdf" class="button outline"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#book"/></svg>User guide</a></div>
+          <h3>Available methods</h3>
+          <ul>
+            <li>Linear-response time-dependent density functional theory through the Casida equation</li>
+            <li>Full-frequency GW with an optional local-density vertex correction, without spin–orbit coupling</li>
+            <li>Construction and solution of the Bethe–Salpeter equation</li>
+          </ul>
+          <h3>Calculation inputs</h3>
+          <p>Start from the wave functions and Kohn–Sham energies calculated with PARSEC. NanoGW also supports PARATEC inputs by converting plane-wave functions to a real-space representation.</p>
+          <h3>How to cite NanoGW</h3>
+          <p>Cite the first paper for NanoGW. Include the second when you use interpolative separable density fitting.</p>
+          <ul class="ref-list"><li><a href="../publications/#paper-79">Optical excitations in organic molecules, clusters, and defects studied by first-principles Green&#x27;s function methods (2006)</a></li><li><a href="../publications/#paper-7">Accelerating Time-Dependent Density Functional Theory and GW Calculations for Molecules and Nanoclusters with Symmetry Adapted Interpolative Separable Density Fitting (2020)</a></li></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="bottom">
+    <div class="wrap footer-row">
+      <a class="brand" href="../"><img src="../assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav aria-label="Footer">
+        <a href="../software/">Software</a>
+          <a href="../publications/">Publications</a>
+          <a href="../about/">About</a>
+      </nav>
+      <a href="#top" class="link">Back to top<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="find" aria-label="Search Real Space">
+    <div class="query-bar">
+      <svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#search"/></svg>
+      <input type="search" placeholder="Search software and publications" aria-label="Search site" autocomplete="off" spellcheck="false" autofocus>
+      <button class="close-search" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button>
+    </div>
+    <div id="matches" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Read about real-space methods, teaching resources, MATLAB examples and research support.">
+  <title>About · Real Space</title>
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap header-row">
+      <a class="brand" href="../"><img src="../assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav id="nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../software/">Software</a>
+        <a href="../publications/">Publications</a>
+        <a aria-current="page" href="../about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="open-search" aria-label="Search site" aria-keyshortcuts="/" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-intro"><div class="wrap">
+      <p class="eyebrow">The project</p>
+      <h1>About Real Space</h1>
+      <p class="lead">Real Space brings together software, research papers and teaching materials for studying the electronic structure of matter on real-space grids.</p>
+    </div></div>
+    <div class="wrap split-content">
+      <nav class="contents" aria-label="About sections">
+        <a href="#methods">Real-space methods</a>
+        <a href="#books">Books and code</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#acknowledgements">Acknowledgements</a>
+      </nav>
+      <div class="reading">
+        <section id="methods">
+          <h2>Real-space methods</h2>
+          <p>How do the positions of atoms in a material affect its electronic and optical properties? Answering that question requires a description of the electrons. As the number of atoms grows, solving for those electrons becomes computationally expensive.</p>
+          <p>Real-space methods represent electronic wave functions on a grid. Finite differences relate a grid point to nearby points, so processors can divide the grid into regions and work on them in parallel. The approach has been applied to ground and excited states in systems ranging from molecules to nanoscale clusters.</p>
+          <p>The project develops algorithms for large eigenvalue problems and methods that reduce the cost of computing empty electronic states in excited-state calculations.</p>
+          <a href="../software/" class="link">Explore the software<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#arrow"/></svg></a>
+        </section>
+        <section id="books">
+          <h2>Books and code</h2>
+          <div class="book">
+            <img src="../images/book.jpg" width="351" height="499" loading="lazy" alt="Cover of Introductory Quantum Mechanics with MATLAB">
+            <div>
+              <h3>Introductory Quantum Mechanics with MATLAB for Atoms, Molecules, Clusters and Nanocrystals</h3>
+              <p>The companion code uses real-space grids to study molecules and clusters. It includes pseudopotentials and grid parameters, so students can begin with atomic species and coordinates.</p>
+              <a href="https://github.com/PARSEC-real-space-code/Matlab_Real_Space" class="link">MATLAB examples on GitHub<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#out"/></svg></a>
+            </div>
+          </div>
+          <h3>Further reading</h3>
+          <ul>
+            <li>Electronic Structure and Optical Properties of Semiconductors</li>
+            <li>Quantum Theory of Real Materials</li>
+            <li>The Optical Properties of Materials, MRS Proceedings, Volume 579</li>
+            <li>Electronic Materials, A New Era in Materials Science</li>
+          </ul>
+        </section>
+        <section id="gallery">
+          <h2>Project gallery</h2>
+          <p>Three illustrations preserved from the original Real Space site.</p>
+          <div class="gallery">
+            <img loading="lazy" src="../images/hamiltonian.png" width="510" height="382" alt="A banded Hamiltonian matrix acting on a wave function">
+            <img loading="lazy" src="../images/orbitals.jpg" width="144" height="144" alt="Yellow isosurfaces above a periodic arrangement of atoms">
+            <img loading="lazy" src="../images/density.jpg" width="144" height="144" alt="A symmetric contour map with four outer lobes">
+          </div>
+        </section>
+        <section id="acknowledgements">
+          <h2>Acknowledgements</h2>
+          <p>Early work on PARSEC began at the University of Minnesota. Contributors developed the numerical solvers, pseudopotential corrections, exchange and correlation methods, periodic boundary conditions, parallel implementation, spin–orbit coupling and documentation.</p>
+          <h3>Research support</h3>
+          <ul>
+            <li>Institute for Computational Engineering and Sciences</li>
+            <li>National Science Foundation</li>
+            <li>US Department of Energy</li>
+            <li>Welch Foundation</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="bottom">
+    <div class="wrap footer-row">
+      <a class="brand" href="../"><img src="../assets/mark.svg" width="42" height="42" alt="">Real Space</a>
+      <nav aria-label="Footer">
+        <a href="../software/">Software</a>
+          <a href="../publications/">Publications</a>
+          <a href="../about/">About</a>
+      </nav>
+      <a href="#top" class="link">Back to top<svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="find" aria-label="Search Real Space">
+    <div class="query-bar">
+      <svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#search"/></svg>
+      <input type="search" placeholder="Search software and publications" aria-label="Search site" autocomplete="off" spellcheck="false" autofocus>
+      <button class="close-search" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button>
+    </div>
+    <div id="matches" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>
